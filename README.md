@@ -114,8 +114,7 @@ healthcare-appointment-analytics/
 ├── powerbi/
 ├── reports/
 ├── images/
-├── README.md
-└── requirements.txt
+└── README.md
 ```
 
 ## Important Analytical Considerations
