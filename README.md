@@ -109,7 +109,12 @@ The dataset includes information about:
 healthcare-appointment-analytics/
 │
 ├── data/
+│   ├── dataset information
+│   
 ├── notebooks/
+│   ├── 01_data_understanding.ipynb
+│   └── 02_data_cleaning.ipynb
+│
 ├── sql/
 ├── powerbi/
 ├── reports/
