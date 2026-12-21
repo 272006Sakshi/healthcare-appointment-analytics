@@ -18,7 +18,8 @@ CREATE TABLE appointments (
     lead_time_days INTEGER,
     invalid_lead_time SMALLINT
 );
-
+-- import cleaned csv data 
+-- run this query to see the table
 SELECT * FROM appointments;
 
 -- no. of records
