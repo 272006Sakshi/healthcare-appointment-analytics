@@ -180,10 +180,10 @@ The age-group comparison suggests that SMS receipt alone does not correspond to 
 *The SQL query includes only neighbourhoods with at least 100 appointments to reduce the influence of very small sample sizes.*
 
 ### Query Output
-The complete result contains 74 neighbourhoods. Save the full query output separately as reports/results/BQ09_neighbourhood_results.csv. A concise top/bottom summary can be added to this report after the CSV is exported and reviewed.
+The complete 74-row result is available in [BQ09_neighbourhood_results.csv](../reports/BQ09_neighbourhood_results.csv). The table below highlights the five highest and five lowest no-show rates; the CSV contains all neighbourhoods.
 
 ### Key Observation
-[Complete after reviewing the 74-row query output. Identify the highest no-show rates among neighbourhoods meeting the 100-appointment threshold, and include their appointment volumes. Avoid ranking locations based on rate alone.]
+Among the 74 neighbourhoods meeting the 100-appointment threshold, SANTOS DUMONT had the highest no-show rate (28.92%; 369 missed out of 1,276 appointments). It was followed by SANTA CECÍLIA (27.46%; 123/448) and SANTA CLARA (26.48%; 134/506). MÁRIO CYPRESTE had the lowest rate (14.56%; 54/371), followed by SOLON BORGES (14.71%; 69/469). The filtered neighbourhood results cover 110,306 appointments and 22,283 missed appointments; 221 records fall outside this comparison because their neighbourhoods did not meet the 100-appointment threshold.
 
 ### Business Interpretation
 Neighbourhood-level differences can help identify locations for further operational investigation. Higher observed rates may prompt a review of access, transport, communication, or scheduling factors, but the dataset does not contain enough information to establish the reason for these differences. Consider both appointment volume and no-show rate when interpreting neighbourhood results.
@@ -200,7 +200,7 @@ Neighbourhood-level differences can help identify locations for further operatio
 The complete result contains 45 combinations. Save the full query output separately as reports/results/BQ10_segment_results.csv. A concise summary of the highest-rate combinations can be added to this report after the CSV is exported and reviewed.
 
 ### Key Observation
-[Complete after reviewing the 45-row query output. Identify the highest no-show rate among groups meeting the 30-appointment threshold, and report the corresponding age group, lead-time group, SMS status, and appointment count.]
+The highest no-show rate was 55.42% for Children with appointments booked more than 60 days in advance and no SMS received (46 missed out of 83 appointments). Other high-rate combinations included Adults booked more than 60 days ahead without SMS (45.95%; 51/111) and Children booked 31–60 days ahead without SMS (45.33%; 403/889). At the other end, Seniors with same-day appointments and no SMS had the lowest rate (3.05%; 193/6,321). These results indicate that longer lead-time groups, particularly those without SMS, feature prominently among the higher-rate segments; however, rates should be considered alongside group size.
 
 ### Business Interpretation
 Combining age group, lead time, and SMS status can reveal segments whose attendance patterns may warrant closer review. These segments can help the hospital prioritise further investigation and evaluate whether scheduling or patient-engagement processes need attention. The results are observational and should not be interpreted as proof that any one characteristic causes a missed appointment.
@@ -216,7 +216,7 @@ Combining age group, lead time, and SMS status can reveal segments whose attenda
 - The 31–60 day lead-time group had the highest no-show rate (34.15%); same-day appointments had the lowest (4.65%).
 - Friday had the highest no-show rate among weekdays (21.23%), while Wednesday had the highest appointment volume (25,867).
 - Appointments marked as SMS received had a higher observed no-show rate than those without SMS (27.57% vs. 16.70%); this is an association, not a causal effect.
-- Neighbourhood and combined-segment findings will be added after reviewing the complete BQ-09 and BQ-10 result exports.
+- Among neighbourhoods with at least 100 appointments, SANTOS DUMONT had the highest no-show rate (28.92%), while MÁRIO CYPRESTE had the lowest (14.56%).\n- In the 45 qualifying age/lead-time/SMS combinations, the highest no-show rate was 55.42% for Children booked more than 60 days ahead with no SMS received (83 appointments).
 
 ### Business Recommendations for Further Investigation
 - Monitor the overall no-show rate as a baseline operational KPI.
