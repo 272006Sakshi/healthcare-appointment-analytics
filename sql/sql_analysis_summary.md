@@ -141,7 +141,11 @@ This document presents the results of the SQL analysis performed on the Medical 
 
 | Age Group | Total SMS Appointments | Missed Appointments | No-show Rate (%) |
 |---|---:|---:|---:|
-| [Age Group] | [Value] | [Value] | [Value] |
+| Young Adults | 5715 | 2031 | 35.54 |
+| Adults | 7399 | 2271 | 30.69 |
+| Children | 8021 | 2425 | 30.23 |
+| Middle-aged | 7714 | 1782 | 23.10 |
+| Seniors | 6633 | 1275 | 19.22 |
 
 ### Key Observation
 [Identify age groups with relatively high no-show rates despite SMS reminders.]
