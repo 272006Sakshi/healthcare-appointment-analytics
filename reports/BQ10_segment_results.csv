@@ -1,0 +1,46 @@
+age_group,lead_time_group,sms_status,total_appointments,missed_appointments,no_show_rate
+Children,More than 60 Days,No SMS Received,83,46,55.42
+Adults,More than 60 Days,No SMS Received,111,51,45.95
+Children,31-60 Days,No SMS Received,889,403,45.33
+Young Adults,More than 60 Days,No SMS Received,63,28,44.44
+Adults,31-60 Days,No SMS Received,634,281,44.32
+Young Adults,More than 60 Days,SMS Received,111,48,43.24
+Young Adults,31-60 Days,No SMS Received,437,188,43.02
+Young Adults,8-30 Days,No SMS Received,1850,763,41.24
+Children,8-30 Days,No SMS Received,3209,1252,39.02
+Young Adults,31-60 Days,SMS Received,757,285,37.65
+Adults,8-30 Days,No SMS Received,2421,906,37.42
+Young Adults,8-30 Days,SMS Received,3093,1132,36.60
+Children,31-60 Days,SMS Received,1443,501,34.72
+Children,More than 60 Days,SMS Received,135,46,34.07
+Adults,31-60 Days,SMS Received,1031,348,33.75
+Middle-aged,8-30 Days,No SMS Received,2270,748,32.95
+Young Adults,1-7 Days,SMS Received,1754,566,32.27
+Adults,8-30 Days,SMS Received,3801,1226,32.25
+Middle-aged,31-60 Days,No SMS Received,696,224,32.18
+Children,8-30 Days,SMS Received,4206,1302,30.96
+Young Adults,1-7 Days,No SMS Received,2711,807,29.77
+Middle-aged,31-60 Days,SMS Received,1048,303,28.91
+Seniors,More than 60 Days,No SMS Received,291,84,28.87
+Adults,More than 60 Days,SMS Received,196,55,28.06
+Children,1-7 Days,No SMS Received,3964,1091,27.52
+Adults,1-7 Days,SMS Received,2371,642,27.08
+Adults,1-7 Days,No SMS Received,3846,1030,26.78
+Seniors,8-30 Days,No SMS Received,2122,552,26.01
+Children,1-7 Days,SMS Received,2237,576,25.75
+Seniors,31-60 Days,No SMS Received,568,141,24.82
+Middle-aged,8-30 Days,SMS Received,3545,867,24.46
+Middle-aged,1-7 Days,No SMS Received,4879,1104,22.63
+Middle-aged,More than 60 Days,No SMS Received,196,43,21.94
+Seniors,More than 60 Days,SMS Received,544,117,21.51
+Middle-aged,More than 60 Days,SMS Received,365,78,21.37
+Seniors,8-30 Days,SMS Received,2879,577,20.04
+Seniors,31-60 Days,SMS Received,780,155,19.87
+Middle-aged,1-7 Days,SMS Received,2756,534,19.38
+Seniors,1-7 Days,No SMS Received,5237,996,19.02
+Seniors,1-7 Days,SMS Received,2430,426,17.53
+Children,Same Day,No SMS Received,11212,779,6.95
+Young Adults,Same Day,No SMS Received,5953,305,5.12
+Adults,Same Day,No SMS Received,7610,266,3.50
+Middle-aged,Same Day,No SMS Received,7466,249,3.34
+Seniors,Same Day,No SMS Received,6321,193,3.05
