@@ -21,7 +21,7 @@ SELECT
         / COUNT(*), 2
     ) AS no_show_rate
 
-select * FROM appointments;
+FROM appointments;
 
 -- 02. What are the monthly appointment volumes and no-show rates?
 -- Business objective: Identify monthly demand patterns and changes in missed appointments.
