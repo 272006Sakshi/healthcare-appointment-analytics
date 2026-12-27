@@ -197,7 +197,7 @@ Neighbourhood-level differences can help identify locations for further operatio
 *The SQL query includes only combinations with at least 30 appointments to avoid highlighting very small groups.*
 
 ### Query Output
-The complete result contains 45 combinations. Save the full query output separately as reports/results/BQ10_segment_results.csv. A concise summary of the highest-rate combinations can be added to this report after the CSV is exported and reviewed.
+The complete 45-row result is available in [BQ10_segment_results.csv](../reports/BQ10_segment_results.csv). The table below highlights the highest- and lowest-rate combinations; the CSV contains all qualifying combinations.
 
 ### Key Observation
 The highest no-show rate was 55.42% for Children with appointments booked more than 60 days in advance and no SMS received (46 missed out of 83 appointments). Other high-rate combinations included Adults booked more than 60 days ahead without SMS (45.95%; 51/111) and Children booked 31–60 days ahead without SMS (45.33%; 403/889). At the other end, Seniors with same-day appointments and no SMS had the lowest rate (3.05%; 193/6,321). These results indicate that longer lead-time groups, particularly those without SMS, feature prominently among the higher-rate segments; however, rates should be considered alongside group size.
@@ -216,7 +216,8 @@ Combining age group, lead time, and SMS status can reveal segments whose attenda
 - The 31–60 day lead-time group had the highest no-show rate (34.15%); same-day appointments had the lowest (4.65%).
 - Friday had the highest no-show rate among weekdays (21.23%), while Wednesday had the highest appointment volume (25,867).
 - Appointments marked as SMS received had a higher observed no-show rate than those without SMS (27.57% vs. 16.70%); this is an association, not a causal effect.
-- Among neighbourhoods with at least 100 appointments, SANTOS DUMONT had the highest no-show rate (28.92%), while MÁRIO CYPRESTE had the lowest (14.56%).\n- In the 45 qualifying age/lead-time/SMS combinations, the highest no-show rate was 55.42% for Children booked more than 60 days ahead with no SMS received (83 appointments).
+- Among neighbourhoods with at least 100 appointments, SANTOS DUMONT had the highest no-show rate (28.92%), while MÁRIO CYPRESTE had the lowest (14.56%).
+- In the 45 qualifying age/lead-time/SMS combinations, the highest no-show rate was 55.42% for Children booked more than 60 days ahead with no SMS received (83 appointments).
 
 ### Business Recommendations for Further Investigation
 - Monitor the overall no-show rate as a baseline operational KPI.
