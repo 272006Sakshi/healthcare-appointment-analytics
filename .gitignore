@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Local patient-level datasets (keep raw and cleaned CSVs out of Git)
+data/raw/*.csv
+data/cleaned/*.csv
