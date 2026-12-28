@@ -1,2 +1,2 @@
-# dashnboard Images(in progress)
+# dashboard Images(in progress)
 
