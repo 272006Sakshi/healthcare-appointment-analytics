@@ -4,11 +4,11 @@ This project uses the **Medical Appointment No Shows** dataset.
 
 - **Source:** [Kaggle – Medical Appointment No Shows](https://www.kaggle.com/datasets/joniarroba/noshowappointments)
 - **Original file name:** `KaggleV2-May-2016.csv`
-- **Original shape:** 110,527 rows × 14 columns
+- **Shape:** 110,527 rows × 14 columns
 
 ## Local file placement
 
-The raw and cleaned patient-level CSV files are not committed to this public repository.
+The raw and cleaned patient-level CSV files are not committed to this repository.
 
 1. Download the original dataset from Kaggle.
 2. Place the original file at `data/raw/KaggleV2-May-2016.csv`.
